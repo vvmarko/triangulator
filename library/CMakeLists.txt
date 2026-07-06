@@ -11,6 +11,7 @@ list(APPEND TRIANGULATOR_SRCS
     src/global_vars.cpp
     src/drawing.cpp
     src/math_functions.cpp
+    src/halfint.cpp
     )
 
 # List of directories to include header files from.

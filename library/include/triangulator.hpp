@@ -38,5 +38,6 @@ using namespace std;
 #include "global_vars.hpp"
 #include "drawing.hpp"
 #include "math_functions.hpp"
+#include "halfint.hpp"
 
 #endif

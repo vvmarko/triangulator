@@ -8,6 +8,7 @@ list(APPEND tests
   volume-squared-color-test.cpp
   cayleymengertest.cpp
   volumesquaredtest.cpp
+  halfint_test.cpp
     )
 
 # Enabling testing.
